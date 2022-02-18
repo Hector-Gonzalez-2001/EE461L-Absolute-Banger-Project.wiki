@@ -5,8 +5,6 @@ Object oriented programming to optimize for codebase expansion
 
 **User Stories:**
 
-***
-
 As a user, I want to be able to see which hardware are available
 As a user, I want to be able to login and see my personal hardware requests and information
 As a user, I want to ensure my login password is secure 
