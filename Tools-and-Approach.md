@@ -24,7 +24,7 @@ Apply an iterative approach, where we ensure that we have a working product ever
 | SR2:  PoC will manage all accounts through an external database. | SN1 |
 | SR3: PoC App shall have a mechanism for encrypting user-id and password | SN1 |
 | SR5: PoC App shall have a mechanism for creating new projects or accessing existing projects through an external database. |
- | --- |
-| --- | --- |
+ | SN2, SN3, SN4, SN5 |
+| SR6: PoC App shall have an ability to display available hardware, support requests, and allow users to view requests. | | SN3 |
 | --- | --- |
 | --- | --- |
