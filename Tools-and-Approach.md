@@ -18,4 +18,5 @@ _**Choice of Tools**_:
 _**Approach**_:
 Apply an iterative approach, where we ensure that we have a working product every 2 weeks before continuing on adding future work items. We will ensure that each of us completes a work item every week to ensure completing tasks in a timely manner. We will conduct weekly meetings to ensure that any issues that arise are dealt with immediately. Once a fully working product is created, we will regroup, reassess, and plan for the next iteration in the AGILE development process.
 
-![image](https://user-images.githubusercontent.com/89563919/154784985-7c8f8959-a55f-46ae-a059-6c5518b7a944.png)
+| _**System Requirements**_ | _**Stakeholder Needs Met**_ |
+| --- | --- |
