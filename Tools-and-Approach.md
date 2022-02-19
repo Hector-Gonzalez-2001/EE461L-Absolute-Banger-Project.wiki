@@ -25,7 +25,7 @@ Apply an iterative approach, where we ensure that we have a working product ever
 | SR3: PoC App shall have a mechanism for encrypting user-id and password | SN1 |
 | SR5: PoC App shall have a mechanism for creating new
 projects or accessing existing projects through an external
-database.
+database. |
  | --- |
 | --- | --- |
 | --- | --- |
