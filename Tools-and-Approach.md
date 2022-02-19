@@ -23,9 +23,7 @@ Apply an iterative approach, where we ensure that we have a working product ever
 | SR1: PoC app will contain a front-end web application that allows for user registration, user sign in, project management, and database access, and various other inputs/outputs as needed. | SN1, SN2, SN3, SN4, SN5 |
 | SR2:  PoC will manage all accounts through an external database. | SN1 |
 | SR3: PoC App shall have a mechanism for encrypting user-id and password | SN1 |
-| SR5: PoC App shall have a mechanism for creating new
-projects or accessing existing projects through an external
-database. |
+| SR5: PoC App shall have a mechanism for creating new projects or accessing existing projects through an external database. |
  | --- |
 | --- | --- |
 | --- | --- |
