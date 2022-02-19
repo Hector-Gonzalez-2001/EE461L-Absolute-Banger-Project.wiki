@@ -5,3 +5,12 @@ _**Collaboration Tools**_:
 * Kanban Boards
 * Trello
 * Jira
+
+_**Choice of Tools**_:
+* Python 
+* MongoDB 
+* React.js
+* Pymongo
+* dnspython
+* Python Flask
+* Heroku
