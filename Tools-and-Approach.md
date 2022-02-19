@@ -20,3 +20,10 @@ Apply an iterative approach, where we ensure that we have a working product ever
 
 | _**System Requirements**_ | _**Stakeholder Needs Met**_ |
 | --- | --- |
+| SR1: PoC app will contain a front-end web application that allows for user registration, user sign in, project management, and database access, and various other inputs/outputs as needed. | --- |
+| --- | --- |
+| --- | --- |
+| --- | --- |
+| --- | --- |
+| --- | --- |
+| --- | --- |
