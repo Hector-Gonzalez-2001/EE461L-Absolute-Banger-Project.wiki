@@ -1,4 +1,4 @@
-Team Members: 
+**Team Members**: 
 * Hector Gonzalez
 * Seema Kulkarni
 * Johnny Do
@@ -6,4 +6,5 @@ Team Members:
 * Arya Amin
 * Tanya Shiramagond
 
-Spring Velocity:
+**Spring Velocity**:
+* Conduct weekly sprints, where meetings will occur every Friday 11am - 12pm to monitor and evaluate the progress of a sprint.
